@@ -2,6 +2,16 @@
 
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
+## Status / 現状
+
+- Updated: 2026-12-26
+- Stage: Has a small word-frequency program in 17 languages, plus a script that checks them all. Ten more languages, such as Swift and C#, have no code yet. Last updated Nov 8.
+- Next: Nothing is scheduled. The README lists the ten languages that are still planned.
+
+- 更新日: 2026-12-26
+- 段階: 共通のお題(単語の頻度)のプログラムを 17 言語で用意し、まとめて確かめるスクリプトもある。Swift や C# など 10 言語は未着手。最後の更新は 11/8。
+- 次にやること: 決まった予定はない。未着手の 10 言語が README に並んでいる。
+
 ## English
 
 ### Overview
