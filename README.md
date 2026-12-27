@@ -2,6 +2,17 @@
 
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
+## Status / 現状
+
+- Updated / 更新日: 2026-12-27
+- Stage / 段階: Word-frequency programs in 17 languages share one input and check script; 10 more languages have no code yet. Last commit: Nov 8. / 単語頻度のプログラムが 17 言語にあり、入力と照合スクリプトは共通。ほかの 10 言語はコードなし。最後のコミットは 11/8。
+- Next / 次にやること: No open issues. The README lists the 10 planned languages. / open の Issue は無い。README に未着手の 10 言語が並んでいる。
+
+## Analysis / 分析
+
+- [Analysis](docs/analysis.md) (Japanese): guidelines for changes, assessment, and improvements / 改修の指針・観点別の評価・改善点
+- [Metrics](docs/metrics.csv): weekly commits, pull requests, and issues / 週ごとのコミット・PR・Issue など
+
 ## English
 
 ### Overview
