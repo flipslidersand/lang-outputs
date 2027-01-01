@@ -4,13 +4,14 @@
 
 ## Status / 現状
 
-- Updated: 2026-12-26
-- Stage: Has a small word-frequency program in 17 languages, plus a script that checks them all. Ten more languages, such as Swift and C#, have no code yet. Last updated Nov 8.
-- Next: Nothing is scheduled. The README lists the ten languages that are still planned.
+- Updated / 更新日: 2026-12-27
+- Stage / 段階: Word-frequency programs in 17 languages share one input and check script; 10 more languages have no code yet. Last commit: Nov 8. / 単語頻度のプログラムが 17 言語にあり、入力と照合スクリプトは共通。ほかの 10 言語はコードなし。最後のコミットは 11/8。
+- Next / 次にやること: No open issues. The README lists the 10 planned languages. / open の Issue は無い。README に未着手の 10 言語が並んでいる。
 
-- 更新日: 2026-12-26
-- 段階: 共通のお題(単語の頻度)のプログラムを 17 言語で用意し、まとめて確かめるスクリプトもある。Swift や C# など 10 言語は未着手。最後の更新は 11/8。
-- 次にやること: 決まった予定はない。未着手の 10 言語が README に並んでいる。
+## Analysis / 分析
+
+- [Analysis](docs/analysis.md) (Japanese): guidelines for changes, assessment, and improvements / 改修の指針・観点別の評価・改善点
+- [Metrics](docs/metrics.csv): weekly commits, pull requests, and issues / 週ごとのコミット・PR・Issue など
 
 ## English
 
